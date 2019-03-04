@@ -18,4 +18,4 @@ __Troubleshooting Steps.__
 2. From jenkins homepage > __Manage Jenkins__ > __Configure Global Security__.  
 3. Under Configure Global Security, search keyword : __CSRF Protection__.  and make configuration as shown in below screenshot and save it, this will resolve the issue.
 
-http://i1311.photobucket.com/albums/s673/hemanth22hemu/Personal%20Profile/OracleDeveloper_zpslgd4v7bk.jpg
+![alt text](http://i1311.photobucket.com/albums/s673/hemanth22hemu/Personal%20Profile/OracleDeveloper_zpslgd4v7bk.jpg "Troubleshooting.")  
