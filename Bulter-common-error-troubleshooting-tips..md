@@ -1,6 +1,6 @@
 Hello user,
 
-When you below kind of errors, perform below troubleshooting tip.
+When you have below kind of errors, perform below troubleshooting tip.
 ```
 [root@12d21c4bf969 /]# butler plugins import --server http://localhost:8080/ --username admin --password admin
 Installing jdk-tool@1.2
